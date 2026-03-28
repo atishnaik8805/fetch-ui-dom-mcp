@@ -1,0 +1,22 @@
+# Node.js
+node_modules/
+dist/
+build/
+*.log
+.env*
+coverage/
+.nyc_output/
+
+# IDEs/Editors
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Misc
+*.tmp
+.context/
